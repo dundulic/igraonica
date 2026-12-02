@@ -46,6 +46,12 @@
           "q": "Koliko ranije da rezervišemo termin za vikend?",
           "a": "Vikend termini u Beogradu se brzo popune, naročito u proleće i jesen, pa preporučujemo da pošaljete upit čim znate datum proslave."
         }
+      ],
+      "nearbyText": "Pored svih beogradskih opština dolazimo i u mesta u okolini – pošaljite nam tačnu adresu u upitu.",
+      "nearby": [],
+      "nearest": [
+        "pokretna-igraonica-smederevo",
+        "pokretna-igraonica-mladenovac"
       ]
     },
     {
@@ -89,6 +95,12 @@
           "q": "Možemo li iznajmiti samo Bubble House bez dvorca?",
           "a": "Možete. Ako nemate mesta za ceo paket, uzmite samo stavke koje vam odgovaraju – na primer Bubble House i facepainting – a cenu dogovaramo po vašoj meri."
         }
+      ],
+      "nearbyText": "Ako slavite van grada, na salašu ili u vikendici, napišite nam mesto i adresu, pa ćemo potvrditi dolazak.",
+      "nearby": [],
+      "nearest": [
+        "pokretna-igraonica-beograd",
+        "pokretna-igraonica-smederevo"
       ]
     },
     {
@@ -136,6 +148,12 @@
           "q": "Koliko dugo traje iznajmljivanje?",
           "a": "Cene paketa su po satu (60€, 70€ ili 80€), a vi birate koliko sati vam treba. Okvirnu cenu za vaše trajanje vidite odmah u formi za rezervaciju."
         }
+      ],
+      "nearbyText": "Za sela u opštini i mesta u okolini dovoljno je da nam u upitu napišete tačnu adresu.",
+      "nearby": [],
+      "nearest": [
+        "pokretna-igraonica-smederevo",
+        "pokretna-igraonica-beograd"
       ]
     },
     {
@@ -143,8 +161,8 @@
       "name": "Smederevo",
       "locative": "u Smederevu",
       "genitive": "iz Smedereva",
-      "title": "Pokretna igraonica Smederevo | Dečiji rođendani",
-      "description": "Dečiji rođendan i krštenje u Smederevu uz pokretnu igraonicu: dvorci na naduvavanje, Bubble House, Tiffany sto i stolice i facepainting.",
+      "title": "Igraonice Smederevo – pokretna igraonica na vašoj adresi",
+      "description": "Tražite igraonicu u Smederevu? Dovozimo dvorce na naduvavanje, Bubble House i facepainting za rođendane, krštenja i vrtiće. Od 60€ po satu.",
       "tagline": "Bubble Fiesta u Smederevu i okolini",
       "lead": "Dečiji rođendani, krštenja i proslave u vrtićima – donosimo dvorce na naduvavanje, Bubble House i facepainting na vašu adresu u Smederevu.",
       "image": "beli-dvorac-sa-bazenom-i-lopticama-u-sali",
@@ -152,24 +170,29 @@
       "introHeading": "Rođendan koji deca pamte, bez vožnje do igraonice",
       "intro": [
         "Kada organizujete dečiji rođendan u Smederevu, najveće pitanje je obično gde smestiti decu, a gde odrasle. Uz pokretnu igraonicu ne morate da birate: proslavu pravite u restoranu, sali ili kod kuće, a mi donosimo beli dvorac na naduvavanje, Bubble House i kutak sa Tiffany stolom i stolicama baš tamo.",
+        "Umesto da tražite igraonice sa slobodnim terminom, igraonica dolazi kod vas: postavljamo je u kuće i dvorišta, sale i restorane za proslave, bašte i vikendice. Napolju nam treba ravna površina i utičnica, a u zatvorenom dogovaramo mesto i postavku prema veličini prostora.",
         "Rado dolazimo i u vrtiće za proslave kraja godine, Dečiju nedelju ili rođendane više dece odjednom. Postavka je bezbedna i pregledna – uz pakete 2 i 3 dobijate ogradu, puzzle podlogu i bazen sa lopticama – a dve žene iz našeg tima vode računa o svakom detetu.",
-        "Dolazimo i u Radinac, Vranovo, Lipe, Kolare, Mihajlovac, Udovice i druga mesta oko Smedereva. Uz igraonicu možete da dodate facepainting, koji je uz Paket 3 gratis."
+        "Uz igraonicu možete da dodate facepainting, koji je uz Paket 3 gratis. Ako nemate prostora za ceo paket, sastavićemo manju postavku po vašoj meri."
       ],
       "venues": [
-        "restorani i sale",
         "kuće i dvorišta",
+        "sale i restorani",
         "vrtići",
-        "igraonice",
+        "bašte",
         "vikendice uz Dunav"
       ],
       "faq": [
         {
-          "q": "Dolazite li u sela oko Smedereva?",
-          "a": "Da, dolazimo u Radinac, Vranovo, Lipe, Kolare, Mihajlovac, Udovice, Seonu i druga mesta u okolini. Tačnu adresu napišite u upitu za rezervaciju."
+          "q": "Dolazite li u Smederevsku Palanku i Požarevac?",
+          "a": "Da. Pored Smedereva dolazimo i u Smederevsku Palanku, Požarevac i druga okolna mesta. Tačnu adresu napišite u upitu za rezervaciju."
         },
         {
           "q": "Može li igraonica u vrtiću za proslavu kraja godine?",
           "a": "Može. Javite nam koliko dece se očekuje i koliko prostora imate u sali ili dvorištu vrtića, pa ćemo predložiti postavku i trajanje."
+        },
+        {
+          "q": "Šta ako nemamo dvorište?",
+          "a": "Nije problem – igraonicu postavljamo i u zatvorenom, u sali, restoranu ili većoj prostoriji u kući. Za manji prostor predlažemo Bubble House, Tiffany sto i kutak sa slagalicama, bojankama i plastelinom, a dvorac kada ima dovoljno mesta i visine."
         },
         {
           "q": "Da li je dvorac bezbedan i za mlađu decu?",
@@ -178,7 +201,22 @@
         {
           "q": "Koliko košta facepainting uz igraonicu?",
           "a": "Uz Paket 1 facepainting se doplaćuje 20€, uz Paket 2 10€, a uz Paket 3 je gratis."
+        },
+        {
+          "q": "Može li igraonica tokom proslave u restoranu?",
+          "a": "Može. Restoran nam odredi deo sale za decu, a mi igraonicu pripremimo pre nego što stignu gosti. Dve žene iz našeg tima su uz decu sve vreme dok traje proslava."
         }
+      ],
+      "h1": "Pokretna igraonica za proslave u Smederevu",
+      "nearbyText": "Pored samog grada dolazimo i u Smederevsku Palanku i Požarevac, kao i u okolna mesta. Pošaljite nam adresu u upitu i potvrdićemo termin i dolazak.",
+      "nearby": [
+        "Smederevska Palanka",
+        "Požarevac"
+      ],
+      "nearbyPending": true,
+      "nearest": [
+        "pokretna-igraonica-mladenovac",
+        "pokretna-igraonica-beograd"
       ]
     },
     {
@@ -186,46 +224,59 @@
       "name": "Niš",
       "locative": "u Nišu",
       "genitive": "iz Niša",
-      "title": "Pokretna igraonica Niš | Dvorci za dečiji rođendan",
-      "description": "Pokretna igraonica u Nišu: beli dvorci na naduvavanje, Bubble House, facepainting i čuvanje dece za rođendane, krštenja i slave. Od 60€ po satu.",
-      "tagline": "Bubble Fiesta u Nišu i Niškoj Banji",
-      "lead": "Proslava u restoranu na Paliluli, kod kuće na Pantelej ili u dvorištu u Niškoj Banji – donosimo dvorce, Bubble House i animaciju za decu na vašu adresu u Nišu.",
+      "title": "Pokretna igraonica i Bubble House Niš | Bubble Fiesta",
+      "description": "Bubble House, dvorci na naduvavanje i animacija za decu na vašoj adresi u Nišu – za rođendane, krštenja i slave, u sali ili dvorištu. Od 60€ po satu.",
+      "tagline": "Bubble Fiesta u Nišu i okolini",
+      "lead": "Rođendan u restoranu, krštenje u sali ili proslava u dvorištu – donosimo dvorce na naduvavanje, providni Bubble House i animaciju za decu na vašu adresu u Nišu.",
       "image": "dvorac-sa-toboganom-i-dekoracijom-od-balona",
       "imageAlt": "Beli dvorac na naduvavanje sa toboganom i dekoracijom od balona",
-      "introHeading": "Od Medijane do Niške Banje – igraonica dolazi kod vas",
+      "introHeading": "Bubble House, dvorci i kutak za igru na jednom mestu",
       "intro": [
-        "Niš je grad velikih porodičnih slavlja – krštenja, rođendani i slave okupe mnogo gostiju, a deca su tu od prvog do poslednjeg minuta. Umesto da ih vodite u igraonicu na drugom kraju grada, mi dovozimo beli dvorac na naduvavanje, Bubble House i Tiffany kutak tamo gde slavite.",
-        "Igraonicu postavljamo u sale i restorane za proslave na Medijani, Paliluli, Pantelej i Crvenom Krstu, ali i u kuće i dvorišta. Za veće dvorište u Niškoj Banji, Gornjoj Toponici ili Popovcu odličan je Paket 3 sa oba dvorca, a za skromniji prostor dovoljni su Bubble House i sto sa slagalicama, bojankama i plastelinom.",
-        "Rado dolazimo i u niške vrtiće – za kraj školske godine, maskenbal ili rođendan cele grupe. Dok traje igra, dve žene iz našeg tima vode računa o svakom detetu, a roditelji i vaspitači mogu da se posvete gostima."
+        "Bubble House je providna kuća-balon u kojoj deca mogu da se igraju među šarenim balonima, a odrasli dobijaju fotografije koje se pamte. Deo je sva tri naša paketa, uz beli dvorac na naduvavanje, Tiffany sto i stolice i kutak sa edukativnim igračkama.",
+        "Igraonicu postavljamo u sale i restorane za proslave na Medijani, Paliluli, Pantelej i Crvenom Krstu, kao i u kuće, dvorišta i bašte. U sali je dovoljan deo prostora predviđen za decu, a u većem dvorištu mogu da stanu i oba bela dvorca iz Paketa 3.",
+        "Na krštenjima i slavama, kada se okupi više gostiju, deca imaju svoj deo proslave: skaču u dvorcu, spuštaju se niz tobogan ili crtaju za Tiffany stolom, a dve žene iz našeg tima vode računa o svakom detetu. Rado dolazimo i u vrtiće – za kraj godine ili rođendan cele grupe.",
+        "Cene paketa su po satu – 60€, 70€ ili 80€ – a vi birate koliko sati vam treba. Ako nemate prostora za ceo paket, možete uzeti samo Bubble House ili samo dvorac, a cenu za takvu postavku dogovaramo unapred."
       ],
       "venues": [
         "sale i restorani za slavlja",
         "kuće i dvorišta",
-        "vikendice u Niškoj Banji",
+        "bašte",
         "vrtići",
         "letnje bašte"
       ],
       "faq": [
         {
-          "q": "Dolazite li u Nišku Banju i prigradska naselja?",
-          "a": "Da. Pored gradskih opština Medijana, Palilula, Pantelej, Crveni Krst i Niška Banja, dolazimo i u Gornju Toponicu, Popovac, Donji Komren, Malču, Kamenicu i druga mesta oko Niša. Tačnu adresu napišite u upitu."
+          "q": "Šta je Bubble House?",
+          "a": "Bubble House (neki ga traže i kao „bb house“) je providna kuća-balon na naduvavanje. Deca ulaze unutra i igraju se među balonima, a kuća lepo izgleda i na fotografijama sa rođendana, krštenja ili svadbe. Deo je sva tri naša paketa."
+        },
+        {
+          "q": "Da li Bubble House može i bez dvorca?",
+          "a": "Može. Ako imate manje prostora ili želite samo kuću-balon, uzmite Bubble House kao posebnu stavku, uz Tiffany kutak ili facepainting po želji. Cenu za takvu postavku javljamo kada nam opišete prostor."
         },
         {
           "q": "Može li igraonica na slavi kod kuće?",
           "a": "Može. Ako je dvorište dovoljno ravno, dvorac postavljamo napolju, a u kući obično staju Bubble House i Tiffany sto sa stolicama. Pošaljite nam okvirne dimenzije prostora pa ćemo predložiti postavku."
         },
         {
-          "q": "Da li uz igraonicu dobijamo i animaciju za decu?",
-          "a": "Da. Uz svaki paket dolaze dve žene koje sve vreme paze na decu i vode igru u dvorcu i u kutku sa slagalicama, bojankama i plastelinom. Facepainting se doplaćuje uz pakete 1 i 2, a uz Paket 3 je gratis."
-        },
-        {
           "q": "Koji paket da izaberemo za proslavu u restoranu?",
           "a": "Ako je u restoranu predviđen manji prostor za decu, dobar izbor je Paket 1: dvorac sa bazenom, Bubble House i Tiffany kutak. Ako ima više mesta, Paket 2 donosi i tobogan, ogradu i puzzle podlogu. Pitajte restoran koliko prostora je namenjeno deci."
         },
         {
-          "q": "Dolazite li i u mesta oko Niša, na primer u Aleksinac?",
-          "a": "Da – pogledajte stranicu <a href=\"pokretna-igraonica-aleksinac.html\">pokretna igraonica u Aleksincu</a>. Dolazimo i u Prokuplje, Leskovac i druga mesta na jugu Srbije."
+          "q": "Da li uz igraonicu dobijamo i animaciju za decu?",
+          "a": "Da. Uz svaki paket dolaze dve žene koje sve vreme paze na decu i vode igru u dvorcu i u kutku sa slagalicama, bojankama i plastelinom. Facepainting se doplaćuje uz pakete 1 i 2, a uz Paket 3 je gratis."
+        },
+        {
+          "q": "Dolazite li i u mesta oko Niša?",
+          "a": "Da. Pored gradskih opština dolazimo i u okolna mesta i u Aleksinac – za Aleksinac pogledajte stranicu <a href=\"pokretna-igraonica-aleksinac.html\">pokretna igraonica u Aleksincu</a>. Tačnu adresu napišite u upitu."
         }
+      ],
+      "h1": "Pokretna igraonica i Bubble House u Nišu",
+      "nearbyText": "Pored samog grada dolazimo i u mesta u okolini Niša. Pošaljite nam adresu u upitu, pa ćemo potvrditi termin i dolazak.",
+      "nearby": [],
+      "nearbyPending": true,
+      "nearest": [
+        "pokretna-igraonica-aleksinac",
+        "pokretna-igraonica-mladenovac"
       ]
     },
     {
@@ -233,46 +284,61 @@
       "name": "Aleksinac",
       "locative": "u Aleksincu",
       "genitive": "iz Aleksinca",
-      "title": "Pokretna igraonica Aleksinac | Animacija za decu",
-      "description": "Pokretna igraonica u Aleksincu i okolnim selima: dvorac na naduvavanje, Bubble House i facepainting za dečije proslave u kući, sali ili dvorištu.",
-      "tagline": "Bubble Fiesta u Aleksincu, Žitkovcu i okolini",
-      "lead": "Rođendan u dvorištu, krštenje u sali ili proslava u vrtiću – dovozimo beli dvorac, Bubble House i kutak za igru na vašu adresu u Aleksincu i okolini.",
+      "title": "Igraonica Aleksinac – pokretna igraonica za rođendane",
+      "description": "Pokretna igraonica u Aleksincu i Žitkovcu: dvorac na naduvavanje, Bubble House i facepainting za rođendane, krštenja i slave u kući, sali ili dvorištu.",
+      "tagline": "Rođendani, krštenja i slave u Aleksincu i okolini",
+      "lead": "Rođendan u dvorištu, krštenje u sali ili slava kod kuće – dovozimo beli dvorac na naduvavanje, Bubble House i kutak za igru tamo gde slavite, u Aleksincu i okolini.",
       "image": "deca-na-dvorcu-sa-toboganom-na-rodjendanu",
       "imageAlt": "Deca se igraju na belom dvorcu sa toboganom na rođendanu",
-      "introHeading": "Manji grad, jednako velika zabava",
+      "introHeading": "Igraonica koja dolazi kod vas",
       "intro": [
-        "U Aleksincu se proslave najčešće prave kod kuće ili u nekoj od sala u gradu. Ne morate da tražite igraonicu niti da vozite decu do Niša: beli dvorac na naduvavanje sa bazenom ili toboganom, Bubble House i Tiffany sto sa stolicama postavljamo tamo gde slavite.",
-        "Kuće u Aleksincu i selima oko njega često imaju prostrana dvorišta – na travi lepo stoji i dvorac sa toboganom, a uz bazen sa lopticama i ogradu iz Paketa 2 dobijate pregledan i bezbedan prostor za igru. Dolazimo u Žitkovac, Prćilovicu, Moravac, Vakup, Subotinac, Aleksinački Rudnik, Lužane i druga okolna mesta.",
-        "Za krštenja i rođendane u salama pravimo manju i urednu postavku: Bubble House, kutak sa slagalicama, bojankama i plastelinom i balon mašinu koja pravi oblake mehurića. Dolazimo i u vrtiće – javite nam koliko dece se očekuje."
+        "Kada tražite igraonicu za dečiji rođendan, ne morate da birate između prostora koji vam odgovara i zabave za decu. Bubble Fiesta je pokretna igraonica: dvorac na naduvavanje sa bazenom ili toboganom, providni Bubble House, Tiffany sto sa stolicama i kutak sa slagalicama, bojankama i plastelinom donosimo na adresu koju izaberete u Aleksincu.",
+        "Igraonicu postavljamo u kućama, dvorištima, salama za proslave, restoranima i baštama. Za krštenje ili slavu u sali često je dovoljna manja postavka – Bubble House i kutak za crtanje – dok veliko dvorište lepo primi i dvorac sa toboganom, bazen sa lopticama i ogradu iz Paketa 2, ili oba dvorca iz Paketa 3.",
+        "Kada je proslava napolju, potrebna nam je što ravnija površina bez kamenja i grana i utičnica za duvaljku koja drži dvorac naduvanim. U zatvorenom prostoru dogovaramo se oko mesta i visine plafona; ako je prostor manji, predložićemo stavke koje staju, a cenu za takvu postavku dogovaramo unapred.",
+        "Tokom proslave dve žene iz našeg tima su sve vreme uz decu i paze na njihovu bezbednost, pa roditelji i gosti mogu mirno da slave. Facepainting je gratis uz Paket 3, a uz pakete 1 i 2 se doplaćuje."
       ],
       "venues": [
-        "kuće sa prostranim dvorištem",
+        "kuće i dvorišta",
         "sale za proslave",
         "restorani",
-        "vrtići",
-        "seoska domaćinstva i vikendice"
+        "bašte",
+        "vrtići"
       ],
       "faq": [
         {
-          "q": "Da li dolazite i u sela u opštini Aleksinac?",
-          "a": "Da – u Žitkovac, Prćilovicu, Moravac, Vakup, Subotinac, Aleksinački Rudnik, Lužane, Tešicu, Katun i druga mesta. Dolazimo i u <a href=\"pokretna-igraonica-nis.html\">Niš</a> i njegovu okolinu."
+          "q": "Da li dolazite i u Žitkovac i druga mesta oko Aleksinca?",
+          "a": "Da. Pored Aleksinca dolazimo i u Žitkovac i druga okolna mesta. Tačnu adresu napišite u upitu, a mi ćemo potvrditi termin i dolazak."
         },
         {
           "q": "Šta je potrebno za postavku u dvorištu?",
           "a": "Dovoljno je ravno mesto bez kamenja i grana, nešto veće od samog dvorca, i utičnica do koje možemo da dovedemo produžni kabl za duvaljku. Ogradu i puzzle podlogu iz paketa 2 i 3 donosimo mi."
         },
         {
+          "q": "Može li igraonica na slavi ili krštenju u sali?",
+          "a": "Može. U sali igraonicu postavljamo u deo prostora koji je predviđen za decu. Javite nam okvirnu veličinu tog dela, pa ćemo predložiti postavku – često su dovoljni Bubble House, Tiffany sto i kutak sa igračkama."
+        },
+        {
           "q": "Možemo li da uzmemo samo dvorac sa toboganom?",
           "a": "Možete. Ako vam ne treba ceo paket, izaberite samo ono što želite – na primer samo dvorac sa toboganom ili samo Bubble House – a cenu za takvu postavku dogovaramo pre proslave."
         },
         {
-          "q": "Da li dolazite i na slave i punoletstva?",
-          "a": "Da – na sve vrste veselja: rođendane, krštenja, slave, punoletstva, svadbe i druge porodične proslave. Igraonica je tu da deca imaju svoj kutak dok odrasli slave."
+          "q": "Kako se dogovaramo ako je prognoza loša?",
+          "a": "Dvorci na naduvavanje se ne postavljaju na kiši i jakom vetru. Ako prognoza nije dobra, javite nam se dan-dva ranije da zajedno nađemo natkriveno ili zatvoreno mesto za igraonicu."
         },
         {
-          "q": "Kako da rezervišemo termin u Aleksincu?",
-          "a": "Popunite formu za rezervaciju na sajtu – grad je već upisan – ili nam pišite na WhatsApp ili Viber, odnosno pozovite 062 592 271. Termin je potvrđen kada vam se javimo."
+          "q": "Kako izgleda rezervacija?",
+          "a": "Izaberite paket i popunite formu na sajtu – grad je već upisan – ili nam pišite na WhatsApp ili Viber. Javljamo vam se da potvrdimo termin i dogovorimo detalje."
         }
+      ],
+      "h1": "Pokretna igraonica u Aleksincu",
+      "nearbyText": "Pored samog grada dolazimo i u okolna mesta, na primer u Žitkovac. Ako slavite u nekom drugom selu u opštini, pošaljite nam adresu u upitu i potvrdićemo dolazak.",
+      "nearby": [
+        "Žitkovac"
+      ],
+      "nearbyPending": true,
+      "nearest": [
+        "pokretna-igraonica-nis",
+        "pokretna-igraonica-mladenovac"
       ]
     }
   ],
@@ -294,9 +360,7 @@
     {
       "region": "Podunavlje i Braničevo",
       "towns": [
-        "Smederevska Palanka",
         "Velika Plana",
-        "Požarevac",
         "Kostolac",
         "Kovin",
         "Žabari"

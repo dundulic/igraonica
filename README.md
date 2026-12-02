@@ -30,6 +30,10 @@ nikad sa `/` na početku. Tako sajt radi i kada se otvori direktno sa diska (dvo
 (`python3 -m http.server`), i na hostingu. Na hostingu `.htaccess` linkove `stranica.html` preusmerava (301) na čiste adrese
 (`/stranica`), a canonical tagovi već pokazuju na čiste adrese. `node tools/build.js` javlja grešku ako negde ostane putanja sa `/`.
 
+## Datum izmene u sitemap-u
+`sitemap.xml` → `<lastmod>` je dan kada se **sadržaj** stranice poslednji put promenio, ne dan pokretanja build-a.
+Otisak svake stranice čuva `data/lastmod.json` (commit-uje se zajedno sa sajtom); datum se menja samo kada se promeni sadržaj.
+
 ## Posle svake izmene
 ```bash
 node tools/build.js
@@ -67,6 +71,12 @@ Link je u futeru svake stranice i ispod dugmeta forme. Šta još treba popuniti:
    - `title` (do 60 znakova), `description` (70–155 znakova) – moraju biti drugačiji od ostalih gradova
    - `tagline`, `lead`, `introHeading`, `intro` (2–3 pasusa), `venues`, `faq` (4–5 pitanja), `image`, `imageAlt`
    - Tekst mora biti zaista o tom gradu (naselja, okolna sela, tipični prostori) – ne kopirati tuđi tekst sa zamenjenim imenom; Google takve stranice tretira kao duplikate.
+   - `h1` (opciono) – naslov stranice, npr. „Pokretna igraonica i Bubble House u Nišu"; bez njega je „Pokretna igraonica u …"
+   - `nearbyText` – 1–2 rečenice za odeljak „Dolazimo i u okolna mesta"
+   - `nearby` – okolna mesta **koja je Zorica potvrdila** (idu i u JSON-LD `areaServed` i na /gde-dolazimo); ne upisivati mesta „na pamet"
+   - `nearbyPending: true` – dok spisak nije potvrđen (build ispisuje upozorenje); obrisati kad se spisak dopuni
+   - `nearest` – tačno 2 slug-a najbližih gradova (linkovi „Najbliže stranice")
+   - naziv grada u `lead` + `intro` najviše 4 puta (build proverava)
 3. Ako je grad bio u `otherTowns` (lista na /gde-dolazimo), skloni ga odande.
 4. Pokreni `node tools/build.js` – nova stranica, linkovi na početnoj/futeru/drugim gradovima i sitemap se ažuriraju sami.
 5. Postavi nove/izmenjene fajlove na hosting i u Google Search Console zatraži indeksiranje novog URL-a.

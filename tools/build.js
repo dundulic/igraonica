@@ -195,7 +195,7 @@ for (const c of cities) {
     + ' · <a href="gde-dolazimo.html">ostala mesta u Srbiji</a>';
   const waText = encodeURIComponent(`Zdravo! Zanima me pokretna igraonica ${c.locative} 🎈`);
   const ld = { '@context': 'https://schema.org', '@graph': [
-    business({ id: `${url}#business`, url, areaServed: { '@type': 'City', name: c.name, containedInPlace: { '@type': 'Country', name: 'Srbija' } } }),
+    business({ id: `${url}#business`, url, areaServed: [c.name, ...(c.nearby || [])].map(n => ({ '@type': 'City', name: n, containedInPlace: { '@type': 'Country', name: 'Srbija' } })) }),
     breadcrumbs([['Početna', pageUrl('')], ['Gde dolazimo', pageUrl('gde-dolazimo')], [`Pokretna igraonica ${c.locative}`, url]]),
     faqPage(url, c.faq)
   ] };
@@ -212,8 +212,26 @@ for (const c of cities) {
     venuesList: c.venues.map(v => `<li><svg><use href="#i-check"/></svg>${esc(v[0].toUpperCase() + v.slice(1))}</li>`).join('\n        '),
     packages: packagesHtml(),
     faqItems: c.faq.map((f, i) => `<details${i === 0 ? ' open' : ''}>\n        <summary>${esc(f.q)}</summary>\n        <p>${f.a}</p>\n      </details>`).join('\n      '),
-    otherCityLinks, waText
+    otherCityLinks, waText,
+    // H1: c.h1 (ako postoji) ili "Pokretna igraonica u …"; naziv grada (lokativ) istaknut bojom
+    h1Html: (() => { const h = esc(c.h1 || `Pokretna igraonica ${c.locative}`), l = esc(c.locative);
+      return h.includes(l) ? h.replace(l, `<span class="c-lilac">${l}</span>`) : h; })(),
+    nearbyText: esc(c.nearbyText || ''),
+    nearbyList: (c.nearby || []).length
+      ? `<p class="city-nearby__list">Okolna mesta: ${c.nearby.map(esc).join(', ')} i druga mesta u okolini.</p>` : '',
+    nearestLinks: (c.nearest || []).map(sl => cities.find(o => o.slug === sl)).filter(Boolean).map(cityLink).join(' i ')
   };
+  if (!c.nearbyText) errors.push(`${c.name}: fali nearbyText (data/cities.json)`);
+  if ((c.nearest || []).length !== 2 || (c.nearest || []).some(sl => !cities.find(o => o.slug === sl) || sl === c.slug))
+    errors.push(`${c.name}: "nearest" mora da sadrži tačno 2 slug-a drugih gradova`);
+  if (c.nearbyPending) warnings.push(`PLACEHOLDER: okolna mesta za ${c.name} – dopuni spiskom od Zorice (data/cities.json → nearby), pa obriši "nearbyPending"`);
+  // naziv grada u uvodu (lead + pasusi) najviše 4 puta – bez nagomilavanja ključnih reči
+  {
+    const forms = [c.name, c.locative.replace(/^u /, ''), c.genitive.replace(/^iz /, '')];
+    const re = new RegExp(`(?<![\\p{L}])(${[...new Set(forms)].join('|')})(?![\\p{L}])`, 'gu');
+    const n = ([c.lead, ...c.intro].join(' ').match(re) || []).length;
+    if (n > 4) errors.push(`${c.name}: naziv grada se u uvodu pojavljuje ${n} puta (najviše 4)`);
+  }
   let html = render('city', vars);
   html = html.replace(/\{\{nameUrl\}\}/g, vars.nameUrl);   // u paketima
   write(`${c.slug}.html`, html);
@@ -224,13 +242,13 @@ for (const c of cities) {
 {
   const url = pageUrl('gde-dolazimo');
   const title = 'Gde dolazimo | Pokretna igraonica u celoj Srbiji';
-  const description = 'Pokretna igraonica Bubble Fiesta dolazi u celu Srbiju: Beograd, Novi Sad, Mladenovac, Smederevo, Kragujevac, Niš, Pančevo i druga mesta.';
+  const description = 'Pokretna igraonica Bubble Fiesta dolazi u celu Srbiju: Beograd, Novi Sad, Niš, Aleksinac, Smederevo, Mladenovac i mnoga druga mesta.';
   const allTowns = otherTowns.flatMap(g => g.towns);
   const ld = { '@context': 'https://schema.org', '@graph': [
     breadcrumbs([['Početna', pageUrl('')], ['Gde dolazimo', url]]),
     { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description, inLanguage: 'sr',
       about: { '@id': BUSINESS_ID },
-      mentions: [...cities.map(c => ({ '@type': 'City', name: c.name })), ...allTowns.map(t => ({ '@type': 'City', name: t }))] }
+      mentions: [...cities.flatMap(c => [c.name, ...(c.nearby || [])]), ...allTowns].map(t => ({ '@type': 'City', name: t })) }
   ] };
   const html = render('gde-dolazimo', {
     ...common, title: esc(title), description: esc(description), canonical: url,
@@ -242,10 +260,13 @@ for (const c of cities) {
           <span class="city-card__body"><strong>Pokretna igraonica ${esc(c.locative)}</strong><span>${esc(c.tagline)}</span></span>
         </a>
       </li>`).join('\n      '),
-    townGroups: otherTowns.map(g => `<div class="towns__group">
+    townGroups: cities.filter(c => (c.nearby || []).length).map(c => `<div class="towns__group">
+        <h3>Okolina ${esc(c.genitive.replace(/^iz /, ''))}</h3>
+        <p>${c.nearby.map(esc).join(', ')} – <a href="${c.slug}.html">pokretna igraonica ${esc(c.locative)}</a></p>
+      </div>`).concat(otherTowns.map(g => `<div class="towns__group">
         <h3>${esc(g.region)}</h3>
         <p>${g.towns.map(esc).join(', ')}</p>
-      </div>`).join('\n      ')
+      </div>`)).join('\n      ')
   });
   write('gde-dolazimo.html', html);
   pages.push({ file: 'gde-dolazimo.html', url, priority: '0.6', title, description });
@@ -330,11 +351,29 @@ for (const c of cities) {
 }
 
 /* ---------- 5. sitemap.xml ---------- */
+// lastmod = dan kada se sadržaj stranice poslednji put promenio (ne datum build-a).
+// data/lastmod.json pamti otisak (hash) svake stranice; datum se menja samo kad se promeni sadržaj.
+{
+  const crypto = require('crypto');
+  const lmFile = path.join(ROOT, 'data/lastmod.json');
+  const lm = fs.existsSync(lmFile) ? JSON.parse(fs.readFileSync(lmFile, 'utf8')) : {};
+  const gitDate = f => { try { return require('child_process').execSync(`git log -1 --format=%cs -- "${f}"`, { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim(); } catch { return ''; } };
+  const gitSame = f => { try { return require('child_process').execSync(`git show HEAD:"${f}"`, { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] }).toString() === read(f); } catch { return false; } };
+  for (const p of pages) {
+    const hash = crypto.createHash('sha256').update(read(p.file)).digest('hex').slice(0, 16);
+    const prev = lm[p.file];
+    if (prev && prev.hash === hash) { p.lastmod = prev.date; continue; }
+    // prvi put: ako je fajl isti kao u poslednjem commitu, uzmi datum tog commita
+    p.lastmod = (!prev && gitSame(p.file) && gitDate(p.file)) || TODAY;
+    lm[p.file] = { hash, date: p.lastmod };
+  }
+  fs.writeFileSync(lmFile, JSON.stringify(lm, null, 2) + '\n');
+}
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages.map(p => `  <url>
     <loc>${p.url}</loc>
-    <lastmod>${TODAY}</lastmod>
+    <lastmod>${p.lastmod}</lastmod>
     <priority>${p.priority}</priority>
   </url>`).join('\n')}
 </urlset>

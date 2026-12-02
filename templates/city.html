@@ -17,7 +17,7 @@
   <span class="deco deco--bubble3" aria-hidden="true"></span>
   <div class="container hero__inner">
     <div class="hero__text">
-      <h1><span class="tagline">{{tagline}}</span> Pokretna igraonica <span class="c-lilac">{{locative}}</span></h1>
+      <h1><span class="tagline">{{tagline}}</span> {{h1Html}}</h1>
       <p class="lead">{{lead}}</p>
       <div class="hero__cta">
         <a href="index.html?grad={{nameUrl}}#rezervacija" class="btn btn--lilac">Rezerviši termin {{locative}}</a>
@@ -52,6 +52,12 @@
       </ul>
       <a href="index.html?grad={{nameUrl}}#rezervacija" class="btn btn--mint">Pošalji upit</a>
     </aside>
+  </div>
+  <div class="container city-nearby">
+    <h2>Dolazimo i u okolna mesta</h2>
+    <p>{{nearbyText}}</p>
+    {{nearbyList}}
+    <p class="city-nearby__near">Najbliže stranice: {{nearestLinks}}</p>
   </div>
 </section>
 

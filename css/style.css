@@ -450,3 +450,10 @@ mark.ph{background:var(--yellow);color:var(--ink);padding:0 .3em;border-radius:6
 .form__turnstile:empty{display:none}
 .form__turnstile{display:flex;justify-content:center}
 .form__wa{display:flex;width:max-content;margin:.7rem auto 0}
+
+/* ===== Stranice gradova: okolna mesta ===== */
+.city-nearby{margin-top:3.5rem;max-width:820px}
+.city-nearby h2{font-size:clamp(1.6rem,3vw,2.1rem)}
+.city-nearby__list{color:var(--ink);font-weight:600}
+.city-nearby__near a{color:var(--ink);font-weight:700;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:4px}
+.city-nearby__near a:hover{color:var(--lilac-d)}

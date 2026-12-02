@@ -225,3 +225,30 @@ The logo and share image are no longer placeholders.
   - 404s stay 404s on every host; the proxy setup works;
   - in a real browser, `http://www.…/pokretna-igraonica-nis.html` → canonical URL → "Rezerviši" → `/?grad=Niš#rezervacija` with "Niš" filled into the form.
 - **Not covered by `.htaccess`:** a visitor who opens `https://www.…` or `https://…silvent.rs` needs a valid SSL certificate for that name **before** the redirect can happen. In cPanel → SSL/TLS Status, check that AutoSSL covers `igraonica-bubblefiesta.rs`, `www.igraonica-bubblefiesta.rs` and the `.silvent.rs` alias.
+
+---
+
+## Update (2. 12. 2026): Aleksinac, Niš and Smederevo pages matched to search queries
+Search Console queries: "igraonica aleksinac", "bb house nis", "igraonice smederevo", "igraonica skituljko zitkovac".
+
+| Page | Title | H1 | City text | FAQ |
+|---|---|---|---|---|
+| Aleksinac | Igraonica Aleksinac – pokretna igraonica za rođendane (53) | Pokretna igraonica u Aleksincu | 473 words, 4 paragraphs | 6 |
+| Niš | Pokretna igraonica i Bubble House Niš \| Bubble Fiesta (53) | Pokretna igraonica i Bubble House u Nišu | 481 words, 4 paragraphs | 6 |
+| Smederevo | Igraonice Smederevo – pokretna igraonica na vašoj adresi (56) | Pokretna igraonica za proslave u Smederevu | 417 words, 4 paragraphs | 6 |
+
+- **Copy:**
+  - New meta descriptions (139–151 characters).
+  - The city name appears at most 2 times in the intro (the build enforces at most 4).
+  - Bubble House is explained on the Niš page, with the "bb house" spelling mentioned once.
+  - Any two city texts share at most 7% of their phrases.
+- **New section "Dolazimo i u okolna mesta"** on every city page: a short text, the confirmed nearby places, and links to the two nearest city pages (Aleksinac → Niš, Mladenovac; Niš → Aleksinac, Mladenovac; Smederevo → Mladenovac, Beograd; Beograd → Smederevo, Mladenovac; Novi Sad → Beograd, Smederevo; Mladenovac → Smederevo, Beograd).
+- **Nearby places:** only places named by the owner or the brief are used (Žitkovac; Smederevska Palanka, Požarevac).
+  - The village lists I had written earlier without confirmation were removed from these three pages.
+  - `nearbyPending` keeps a build warning until the owner's list is added.
+  - No pages were created for villages.
+  - The competitor brand "Skituljko" is not used; that query is covered by "Žitkovac".
+- **Structured data:** LocalBusiness `areaServed` = the city + confirmed nearby places as City entries; FAQPage covers all new questions.
+- **/gde-dolazimo:** new groups "Okolina Smedereva" and "Okolina Aleksinca" (plain text + a link to the city page). Smederevska Palanka and Požarevac moved there from the general list.
+- **Sitemap `lastmod`:** now the real last-change date of each page (`data/lastmod.json`), instead of the build date for every URL.
+- **Checks:** generator and link checker pass (relative paths only), HTML is valid, Schema.org vocabulary has 0 errors, page tests 48/48, form tests 15/15 + 22/22.
